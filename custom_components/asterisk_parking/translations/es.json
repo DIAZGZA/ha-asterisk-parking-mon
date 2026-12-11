@@ -1,0 +1,31 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Conectar con Asterisk AMI",
+        "description": "Introduce las credenciales de AMI, el aparcamiento y el rango inclusivo de extensiones de aparcamiento."
+      }
+    },
+    "error": {
+      "cannot_connect": "No se ha podido conectar con AMI o se han rechazado las credenciales.",
+      "invalid_range": "Introduce un rango válido en el que el valor final sea mayor o igual que el inicial.",
+      "range_too_large": "El rango no puede contener más de 200 extensiones."
+    },
+    "abort": {
+      "already_configured": "Esta conexión AMI ya está configurada."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Ajustes del aparcamiento de Asterisk",
+        "description": "Actualiza los datos de conexión de AMI, el aparcamiento y el rango de extensiones."
+      }
+    },
+    "error": {
+      "cannot_connect": "No se ha podido conectar con AMI o se han rechazado las credenciales.",
+      "invalid_range": "Introduce un rango válido en el que el valor final sea mayor o igual que el inicial.",
+      "range_too_large": "El rango no puede contener más de 200 extensiones."
+    }
+  }
+}
